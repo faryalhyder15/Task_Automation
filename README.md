@@ -1,6 +1,6 @@
 # 🤖 Task Automation Scripts
 
-A powerful **Python-based automation tool** that performs multiple real-world tasks such as file management, email extraction, and basic web scraping. This project was developed as part of the **CodeAlpha Python Internship**.
+A powerful **Python-based automation tool** that performs multiple real-world tasks such as file management, email extraction, and basic web scraping. 
 
 ---
 
@@ -97,7 +97,7 @@ Select task (A/B/C/Q): B
 Use demo sample file? (y/n): y
 
 Found 4 unique email(s):
-→ support@codealpha.com
+→ support@company.com
 → admin@example.org
 → alice.smith@gmail.com
 → bob.jones+work@company.co.uk
@@ -112,12 +112,6 @@ Found 4 unique email(s):
 * 🔍 Advanced web scraping with BeautifulSoup
 * 📥 Bulk file processing
 * ☁️ Cloud integration (Google Drive / Dropbox)
-
----
-
-## 🙌 Acknowledgment
-
-This project was built during the **CodeAlpha Internship Program** to practice automation, file handling, and real-world Python scripting.
 
 ---
 
