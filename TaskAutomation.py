@@ -69,7 +69,7 @@ def task_b_extract_emails():
         demo_path = "sample_emails.txt"
         with open(demo_path, "w") as f:
             f.write(
-                "Contact us at support@codealpha.com or admin@example.org\n"
+                "Contact us at support@company.com or admin@example.org\n"
                 "Reach Alice at alice.smith@gmail.com for Python queries.\n"
                 "Invalid: not-an-email, missing@, @nodomain\n"
                 "Also valid: bob.jones+work@company.co.uk\n"
@@ -173,7 +173,6 @@ def main():
     while True:
         print("\n" + "═" * 52)
         print("    🤖  TASK AUTOMATION SCRIPTS  🤖")
-        print("        CodeAlpha Python Internship")
         print("═" * 52)
         print("  [A] Move .jpg files to a folder")
         print("  [B] Extract emails from a .txt file")
